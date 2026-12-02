@@ -1,12 +1,12 @@
 ---
-layout: about
-title: about
+layout: About
+title: About
 permalink: /
 subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: DP.jpg
+  image: DP.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Chennai, India</p>
