@@ -1,7 +1,7 @@
 ---
 layout: Page
-title: News
-permalink: /News/
+title: news
+permalink: /news/
 ---
 
 {% include news.liquid %}
